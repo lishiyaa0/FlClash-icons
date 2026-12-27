@@ -1,7 +1,7 @@
 {
   "name": "FlClash 图标库",
-  "description": "个人 FlClash / Mihomo 图标合集，共 5468 个图标，分 27 套图标集。",
-  "count": 5468,
+  "description": "个人 FlClash / Mihomo 图标合集，共 5470 个图标，分 27 套图标集。",
+  "count": 5470,
   "sets": [
     {
       "name": "NAS",
@@ -107,7 +107,7 @@
     },
     {
       "name": "proxy",
-      "count": 223,
+      "count": 225,
       "desc": "代理软件",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/"
     },
@@ -22476,6 +22476,16 @@
       "name": "x",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/x.png"
+    },
+    {
+      "name": "pipe",
+      "set": "proxy",
+      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/pipe.png"
+    },
+    {
+      "name": "reka",
+      "set": "proxy",
+      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/reka.png"
     },
     {
       "name": "activity-rings",

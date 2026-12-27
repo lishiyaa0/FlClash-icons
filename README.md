@@ -2,7 +2,7 @@
 
 个人 FlClash / Mihomo 策略组图标合集。
 
-**总计：3306 个图标，分 6 套。**
+**总计：5470 个图标，分 27 套。**
 
 | 目录 | 数量 | 来源 | 说明 |
 |---|---|---|---|
@@ -47,7 +47,7 @@ https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/icons.json
 
 | 目录 | 数量 | 内容 | 目录 | 数量 | 内容 |
 |---|---|---|---|---|---|
-| `proxy/` | 223 | 代理软件 | `liumeiti/` | 214 | 流媒体 |
+| `proxy/` | 225 | 代理软件（含 Pipe、Reka） | `liumeiti/` | 214 | 流媒体 |
 | `shejiao/` | 101 | 社交 | `ruanjian/` | 176 | 软件 |
 | `guoqi/` | 316 | 国旗 | `emby/` | 45 | Emby |
 | `youxi/` | 35 | 游戏 | `jichang/` | 30 | 机场 |
