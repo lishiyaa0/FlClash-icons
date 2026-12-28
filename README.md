@@ -2,16 +2,16 @@
 
 个人 FlClash / Mihomo 策略组图标合集。
 
-**总计：5470 个图标，分 27 套。**
+**总计：4709 个图标，分 27 套。**
 
 | 目录 | 数量 | 来源 | 说明 |
 |---|---|---|---|
-| `color/` | 349 | [Koolson/Qure](https://github.com/Koolson/Qure) `IconSet/Color` | 默认风格，当前配置正在使用 |
-| `dark/` | 314 | Koolson/Qure `IconSet/Dark` | 深色风格 |
-| `mini/` | 359 | Koolson/Qure `IconSet/mini` | 小尺寸风格 |
+| `color/` | 235 | [Koolson/Qure](https://github.com/Koolson/Qure) `IconSet/Color` | 默认风格，当前配置正在使用 |
+| `dark/` | 306 | Koolson/Qure `IconSet/Dark` | 深色风格 |
+| `mini/` | 348 | Koolson/Qure `IconSet/mini` | 小尺寸风格 |
 | `oasisic/` | 298 | [Hawaiine/Oasisic-Icons](https://github.com/Hawaiine/Oasisic-Icons) | AI 服务图标，按厂商分类（MIT） |
-| `lige/` | 1539 | [lige47/QuanX-icon-rule](https://github.com/lige47/QuanX-icon-rule) | 离歌图标包：国家 / 国内软件 / 机场 logo |
-| `mihomo/` | 447 | [andongGitHub/mihomo-icons](https://github.com/andongGitHub/mihomo-icons) | mihomo 向图标 |
+| `lige/` | 1446 | [lige47/QuanX-icon-rule](https://github.com/lige47/QuanX-icon-rule) | 离歌图标包：国家 / 国内软件 / 机场 logo |
+| `mihomo/` | 106 | [andongGitHub/mihomo-icons](https://github.com/andongGitHub/mihomo-icons) | mihomo 向图标 |
 
 另有 bgpeer 的 `color/claude_1.png`、`color/douyin_1.png`（由 WebP 转为 PNG）。
 
@@ -47,17 +47,17 @@ https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/icons.json
 
 | 目录 | 数量 | 内容 | 目录 | 数量 | 内容 |
 |---|---|---|---|---|---|
-| `proxy/` | 225 | 代理软件（含 Pipe、Reka） | `liumeiti/` | 214 | 流媒体 |
-| `shejiao/` | 101 | 社交 | `ruanjian/` | 176 | 软件 |
-| `guoqi/` | 316 | 国旗 | `emby/` | 45 | Emby |
-| `youxi/` | 35 | 游戏 | `jichang/` | 30 | 机场 |
-| `jinrong/` | 25 | 金融 | `gouwu/` | 18 | 购物 |
-| `ai/` | 17 | AI 服务 | `sousuo/` | 19 | 搜索 |
-| `xinwen/` | 15 | 新闻 | `youjian/` | 5 | 邮件 |
-| `yinyue/` | 3 | 音乐 | `NAS/` | 3 | NAS |
-| `tiezhi/` | 534 | 贴纸 | `katong/` | 188 | 卡通 |
+| `proxy/` | 166 | 代理软件（含 Pipe、Reka） | `liumeiti/` | 152 | 流媒体 |
+| `shejiao/` | 85 | 社交 | `ruanjian/` | 161 | 软件 |
+| `guoqi/` | 303 | 国旗 | `emby/` | 42 | Emby |
+| `youxi/` | 28 | 游戏 | `jichang/` | 28 | 机场 |
+| `jinrong/` | 25 | 金融 | `gouwu/` | 17 | 购物 |
+| `ai/` | 15 | AI 服务 | `sousuo/` | 15 | 搜索 |
+| `xinwen/` | 12 | 新闻 | `youjian/` | 1 | 邮件 |
+| `yinyue/` | 3 | 音乐 | `NAS/` | 2 | NAS |
+| `tiezhi/` | 533 | 贴纸 | `katong/` | 188 | 卡通 |
 | `shenqibaobei/` | 118 | 神奇宝贝 | `dog/` | 31 | 萌宠 |
-| `dibiao/` | 46 | 地标 | | | |
+| `dibiao/` | 45 | 地标 | | | |
 
 用法同其他目录：
 

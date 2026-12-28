@@ -1,35 +1,35 @@
 {
   "name": "FlClash 图标库",
-  "description": "个人 FlClash / Mihomo 图标合集，共 5470 个图标，分 27 套图标集。",
-  "count": 5470,
+  "description": "个人 FlClash / Mihomo 图标合集，共 4709 个图标，分 27 套图标集。",
+  "count": 4709,
   "sets": [
     {
       "name": "NAS",
-      "count": 3,
+      "count": 2,
       "desc": "NAS",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/NAS/"
     },
     {
       "name": "ai",
-      "count": 17,
+      "count": 15,
       "desc": "AI 服务",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ai/"
     },
     {
       "name": "color",
-      "count": 349,
+      "count": 235,
       "desc": "Qure IconSet/Color（默认风格）",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/"
     },
     {
       "name": "dark",
-      "count": 314,
+      "count": 306,
       "desc": "Qure IconSet/Dark（深色）",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dark/"
     },
     {
       "name": "dibiao",
-      "count": 46,
+      "count": 45,
       "desc": "地标",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dibiao/"
     },
@@ -41,25 +41,25 @@
     },
     {
       "name": "emby",
-      "count": 45,
+      "count": 42,
       "desc": "Emby",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/emby/"
     },
     {
       "name": "gouwu",
-      "count": 18,
+      "count": 17,
       "desc": "购物",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/gouwu/"
     },
     {
       "name": "guoqi",
-      "count": 316,
+      "count": 303,
       "desc": "国旗",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/"
     },
     {
       "name": "jichang",
-      "count": 30,
+      "count": 28,
       "desc": "机场",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/jichang/"
     },
@@ -77,25 +77,25 @@
     },
     {
       "name": "lige",
-      "count": 1539,
+      "count": 1446,
       "desc": "离歌图标包（国家/国内软件/机场）",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/"
     },
     {
       "name": "liumeiti",
-      "count": 214,
+      "count": 152,
       "desc": "流媒体",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/"
     },
     {
       "name": "mihomo",
-      "count": 447,
+      "count": 106,
       "desc": "andongGitHub/mihomo-icons",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/"
     },
     {
       "name": "mini",
-      "count": 359,
+      "count": 348,
       "desc": "Qure IconSet/mini（小尺寸）",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/"
     },
@@ -107,19 +107,19 @@
     },
     {
       "name": "proxy",
-      "count": 225,
+      "count": 166,
       "desc": "代理软件",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/"
     },
     {
       "name": "ruanjian",
-      "count": 176,
+      "count": 161,
       "desc": "软件",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/"
     },
     {
       "name": "shejiao",
-      "count": 101,
+      "count": 85,
       "desc": "社交",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/"
     },
@@ -131,19 +131,19 @@
     },
     {
       "name": "sousuo",
-      "count": 19,
+      "count": 15,
       "desc": "搜索",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/"
     },
     {
       "name": "tiezhi",
-      "count": 534,
+      "count": 533,
       "desc": "贴纸",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/tiezhi/"
     },
     {
       "name": "xinwen",
-      "count": 15,
+      "count": 12,
       "desc": "新闻",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/xinwen/"
     },
@@ -155,13 +155,13 @@
     },
     {
       "name": "youjian",
-      "count": 5,
+      "count": 1,
       "desc": "邮件",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youjian/"
     },
     {
       "name": "youxi",
-      "count": 35,
+      "count": 28,
       "desc": "游戏",
       "base": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/"
     }
@@ -178,19 +178,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/NAS/nas-server.png"
     },
     {
-      "name": "nas-tower",
-      "set": "NAS",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/NAS/nas-tower.png"
-    },
-    {
       "name": "ai-generic",
       "set": "ai",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ai/ai-generic.png"
-    },
-    {
-      "name": "ai-robot",
-      "set": "ai",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ai/ai-robot.png"
     },
     {
       "name": "anthropic",
@@ -243,11 +233,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ai/chatgpt-teal.png"
     },
     {
-      "name": "chatgpt",
-      "set": "ai",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ai/chatgpt.png"
-    },
-    {
       "name": "claude",
       "set": "ai",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ai/claude.png"
@@ -276,11 +261,6 @@
       "name": "AGA",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/AGA.png"
-    },
-    {
-      "name": "AI",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/AI.png"
     },
     {
       "name": "AIA",
@@ -313,29 +293,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/AdWhite.png"
     },
     {
-      "name": "Advertising",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Advertising.png"
-    },
-    {
-      "name": "AfreecaTV",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/AfreecaTV.png"
-    },
-    {
-      "name": "Africa_Map",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Africa_Map.png"
-    },
-    {
       "name": "Airport",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Airport.png"
-    },
-    {
-      "name": "Alibaba",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Alibaba.png"
     },
     {
       "name": "All4",
@@ -346,16 +306,6 @@
       "name": "Amazon",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Amazon.png"
-    },
-    {
-      "name": "Amazon_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Amazon_1.png"
-    },
-    {
-      "name": "America_Map",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/America_Map.png"
     },
     {
       "name": "AmyTelecom",
@@ -373,34 +323,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apeach.png"
     },
     {
-      "name": "App_Store",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/App_Store.png"
-    },
-    {
       "name": "Apple",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apple.png"
-    },
-    {
-      "name": "Apple_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apple_1.png"
-    },
-    {
-      "name": "Apple_2",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apple_2.png"
-    },
-    {
-      "name": "Apple_Fitness+",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apple_Fitness+.png"
-    },
-    {
-      "name": "Apple_Fitness+_Letter",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apple_Fitness+_Letter.png"
     },
     {
       "name": "Apple_Fitness",
@@ -408,54 +333,14 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apple_Fitness.png"
     },
     {
-      "name": "Apple_Music",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apple_Music.png"
-    },
-    {
-      "name": "Apple_News",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apple_News.png"
-    },
-    {
-      "name": "Apple_TV",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apple_TV.png"
-    },
-    {
-      "name": "Apple_TV_Plus",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apple_TV_Plus.png"
-    },
-    {
-      "name": "Apple_Update",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Apple_Update.png"
-    },
-    {
-      "name": "Area",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Area.png"
-    },
-    {
       "name": "Argentina",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Argentina.png"
     },
     {
-      "name": "Asia_Map",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Asia_Map.png"
-    },
-    {
       "name": "Australia",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Australia.png"
-    },
-    {
-      "name": "Auto",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Auto.png"
     },
     {
       "name": "Available",
@@ -473,24 +358,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Azure.png"
     },
     {
-      "name": "BBC_iPlayer",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/BBC_iPlayer.png"
-    },
-    {
       "name": "BBC_iPlayer_1",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/BBC_iPlayer_1.png"
-    },
-    {
-      "name": "BBC_iPlayer_2",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/BBC_iPlayer_2.png"
-    },
-    {
-      "name": "BGP",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/BGP.png"
     },
     {
       "name": "BR",
@@ -543,11 +413,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/BosLife_1.png"
     },
     {
-      "name": "Bot",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Bot.png"
-    },
-    {
       "name": "Brazil",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Brazil.png"
@@ -556,11 +421,6 @@
       "name": "Brown",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Brown.png"
-    },
-    {
-      "name": "Bypass",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Bypass.png"
     },
     {
       "name": "CA",
@@ -603,34 +463,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/ChatGPT.png"
     },
     {
-      "name": "China",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/China.png"
-    },
-    {
-      "name": "China_Map",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/China_Map.png"
-    },
-    {
-      "name": "Cloudflare",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Cloudflare.png"
-    },
-    {
-      "name": "Clubhouse",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Clubhouse.png"
-    },
-    {
       "name": "Clubhouse_1",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Clubhouse_1.png"
-    },
-    {
-      "name": "Clubhouse_2",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Clubhouse_2.png"
     },
     {
       "name": "Copilot",
@@ -643,26 +478,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/CreamData.png"
     },
     {
-      "name": "Cryptocurrency",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Cryptocurrency.png"
-    },
-    {
-      "name": "Cryptocurrency_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Cryptocurrency_1.png"
-    },
-    {
-      "name": "Cryptocurrency_2",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Cryptocurrency_2.png"
-    },
-    {
-      "name": "Cryptocurrency_3",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Cryptocurrency_3.png"
-    },
-    {
       "name": "Cydia",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Cydia.png"
@@ -671,16 +486,6 @@
       "name": "DAZN",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/DAZN.png"
-    },
-    {
-      "name": "DAZN_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/DAZN_1.png"
-    },
-    {
-      "name": "DAZN_2",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/DAZN_2.png"
     },
     {
       "name": "DE",
@@ -696,11 +501,6 @@
       "name": "Dinosaur",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Dinosaur.png"
-    },
-    {
-      "name": "Direct",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Direct.png"
     },
     {
       "name": "Discord",
@@ -726,16 +526,6 @@
       "name": "Disney",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Disney.png"
-    },
-    {
-      "name": "Domestic",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Domestic.png"
-    },
-    {
-      "name": "DomesticMedia",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/DomesticMedia.png"
     },
     {
       "name": "Download",
@@ -788,16 +578,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Epic_Games.png"
     },
     {
-      "name": "Europe_Map",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Europe_Map.png"
-    },
-    {
-      "name": "European_Union",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/European_Union.png"
-    },
-    {
       "name": "FI",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/FI.png"
@@ -816,11 +596,6 @@
       "name": "Facebook",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Facebook.png"
-    },
-    {
-      "name": "Filter",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Filter.png"
     },
     {
       "name": "Final",
@@ -848,11 +623,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Flamingo.png"
     },
     {
-      "name": "ForeignMedia",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/ForeignMedia.png"
-    },
-    {
       "name": "France",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/France.png"
@@ -868,16 +638,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Frog.png"
     },
     {
-      "name": "GIA",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/GIA.png"
-    },
-    {
-      "name": "Game",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Game.png"
-    },
-    {
       "name": "Germany",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Germany.png"
@@ -886,16 +646,6 @@
       "name": "GitHub",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/GitHub.png"
-    },
-    {
-      "name": "GitHub_Letter",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/GitHub_Letter.png"
-    },
-    {
-      "name": "Global",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Global.png"
     },
     {
       "name": "Gmail",
@@ -908,49 +658,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Google.png"
     },
     {
-      "name": "Google_Drive",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Google_Drive.png"
-    },
-    {
-      "name": "Google_Opinion_Rewards",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Google_Opinion_Rewards.png"
-    },
-    {
-      "name": "Google_Search",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Google_Search.png"
-    },
-    {
       "name": "HBO",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/HBO.png"
-    },
-    {
-      "name": "HBO_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/HBO_1.png"
-    },
-    {
-      "name": "HBO_2",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/HBO_2.png"
-    },
-    {
-      "name": "HBO_GO",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/HBO_GO.png"
-    },
-    {
-      "name": "HBO_GO_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/HBO_GO_1.png"
-    },
-    {
-      "name": "HBO_GO_2",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/HBO_GO_2.png"
     },
     {
       "name": "HBO_Max",
@@ -968,34 +678,14 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/HK.png"
     },
     {
-      "name": "HKMTMedia",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/HKMTMedia.png"
-    },
-    {
       "name": "Heart",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Heart.png"
     },
     {
-      "name": "Hijacking",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Hijacking.png"
-    },
-    {
-      "name": "Hong_Kong",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Hong_Kong.png"
-    },
-    {
       "name": "Hulu",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Hulu.png"
-    },
-    {
-      "name": "Hulu_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Hulu_1.png"
     },
     {
       "name": "IEPL",
@@ -1018,16 +708,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/ITV.png"
     },
     {
-      "name": "ITV_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/ITV_1.png"
-    },
-    {
-      "name": "ITV_2",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/ITV_2.png"
-    },
-    {
       "name": "India",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/India.png"
@@ -1036,11 +716,6 @@
       "name": "Infuse",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Infuse.png"
-    },
-    {
-      "name": "Infuse_7",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Infuse_7.png"
     },
     {
       "name": "Ingress",
@@ -1063,19 +738,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/JP.png"
     },
     {
-      "name": "Japan",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Japan.png"
-    },
-    {
       "name": "KKBOX",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/KKBOX.png"
-    },
-    {
-      "name": "KKTV",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/KKTV.png"
     },
     {
       "name": "KR",
@@ -1086,11 +751,6 @@
       "name": "Kakao",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Kakao.png"
-    },
-    {
-      "name": "Korea",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Korea.png"
     },
     {
       "name": "LA",
@@ -1183,16 +843,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Magic.png"
     },
     {
-      "name": "Mail",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Mail.png"
-    },
-    {
-      "name": "Malaysia",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Malaysia.png"
-    },
-    {
       "name": "Media",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Media.png"
@@ -1238,29 +888,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Naiko.png"
     },
     {
-      "name": "Netease_Music",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Netease_Music.png"
-    },
-    {
-      "name": "Netease_Music_Unlock",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Netease_Music_Unlock.png"
-    },
-    {
       "name": "Netflix",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Netflix.png"
-    },
-    {
-      "name": "Netflix_Letter",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Netflix_Letter.png"
-    },
-    {
-      "name": "Nfcloud",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Nfcloud.png"
     },
     {
       "name": "Ninja",
@@ -1276,21 +906,6 @@
       "name": "Notion",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Notion.png"
-    },
-    {
-      "name": "Null_Nation",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Null_Nation.png"
-    },
-    {
-      "name": "Oceania_Map",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Oceania_Map.png"
-    },
-    {
-      "name": "OneDrive",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/OneDrive.png"
     },
     {
       "name": "Ox",
@@ -1408,11 +1023,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Prime_Video_2.png"
     },
     {
-      "name": "Proxy",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Proxy.png"
-    },
-    {
       "name": "Puzzle",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Puzzle.png"
@@ -1421,11 +1031,6 @@
       "name": "QQ",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/QQ.png"
-    },
-    {
-      "name": "Quantumult_X",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Quantumult_X.png"
     },
     {
       "name": "Qure",
@@ -1448,11 +1053,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Rainbow_1.png"
     },
     {
-      "name": "Reject",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Reject.png"
-    },
-    {
       "name": "Renzhe",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Renzhe.png"
@@ -1466,16 +1066,6 @@
       "name": "Rocket",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Rocket.png"
-    },
-    {
-      "name": "Round_Robin",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Round_Robin.png"
-    },
-    {
-      "name": "Round_Robin_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Round_Robin_1.png"
     },
     {
       "name": "Russia",
@@ -1493,24 +1083,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/SG.png"
     },
     {
-      "name": "SSID",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/SSID.png"
-    },
-    {
-      "name": "SSID_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/SSID_1.png"
-    },
-    {
       "name": "SSL",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/SSL.png"
-    },
-    {
-      "name": "STARZ",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/STARZ.png"
     },
     {
       "name": "Scholar",
@@ -1526,16 +1101,6 @@
       "name": "Singapore",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Singapore.png"
-    },
-    {
-      "name": "Siri",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Siri.png"
-    },
-    {
-      "name": "Sling_TV",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Sling_TV.png"
     },
     {
       "name": "Spark",
@@ -1558,11 +1123,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Stack.png"
     },
     {
-      "name": "Star+",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Star+.png"
-    },
-    {
       "name": "Star",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Star.png"
@@ -1576,16 +1136,6 @@
       "name": "Star_2",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Star_2.png"
-    },
-    {
-      "name": "Static",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Static.png"
-    },
-    {
-      "name": "Static_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Static_1.png"
     },
     {
       "name": "Steam",
@@ -1668,26 +1218,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Telegram.png"
     },
     {
-      "name": "Telegram_X",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Telegram_X.png"
-    },
-    {
-      "name": "TestFlight",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/TestFlight.png"
-    },
-    {
-      "name": "TestFlight_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/TestFlight_1.png"
-    },
-    {
-      "name": "TestFlight_2",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/TestFlight_2.png"
-    },
-    {
       "name": "Thailand",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Thailand.png"
@@ -1698,24 +1228,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/TikTok.png"
     },
     {
-      "name": "TikTok_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/TikTok_1.png"
-    },
-    {
-      "name": "TikTok_2",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/TikTok_2.png"
-    },
-    {
       "name": "Tubi",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Tubi.png"
-    },
-    {
-      "name": "Turkey",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Turkey.png"
     },
     {
       "name": "Twitch",
@@ -1731,11 +1246,6 @@
       "name": "UA",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/UA.png"
-    },
-    {
-      "name": "UK",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/UK.png"
     },
     {
       "name": "ULB",
@@ -1761,26 +1271,6 @@
       "name": "Ukraine",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Ukraine.png"
-    },
-    {
-      "name": "United_Kingdom",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/United_Kingdom.png"
-    },
-    {
-      "name": "United_Nations",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/United_Nations.png"
-    },
-    {
-      "name": "United_States",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/United_States.png"
-    },
-    {
-      "name": "United_States_Map",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/United_States_Map.png"
     },
     {
       "name": "Unlock",
@@ -1813,24 +1303,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Want_Want.png"
     },
     {
-      "name": "Want_Want_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Want_Want_1.png"
-    },
-    {
       "name": "WeChat",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/WeChat.png"
-    },
-    {
-      "name": "WeTV",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/WeTV.png"
-    },
-    {
-      "name": "WeTV_Letter",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/WeTV_Letter.png"
     },
     {
       "name": "Weibo",
@@ -1848,16 +1323,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Windows.png"
     },
     {
-      "name": "Windows_11",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Windows_11.png"
-    },
-    {
-      "name": "World_Map",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/World_Map.png"
-    },
-    {
       "name": "X",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/X.png"
@@ -1873,34 +1338,14 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Yahoo.png"
     },
     {
-      "name": "Yahoo_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/Yahoo_1.png"
-    },
-    {
       "name": "YouTube",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/YouTube.png"
     },
     {
-      "name": "YouTube_Letter",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/YouTube_Letter.png"
-    },
-    {
-      "name": "YouTube_Music",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/YouTube_Music.png"
-    },
-    {
       "name": "bilibili",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/bilibili.png"
-    },
-    {
-      "name": "bilibili_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/bilibili_1.png"
     },
     {
       "name": "bilibili_2",
@@ -1913,11 +1358,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/bilibili_3.png"
     },
     {
-      "name": "bilibili_4",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/bilibili_4.png"
-    },
-    {
       "name": "claude_1",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/claude_1.png"
@@ -1928,16 +1368,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/deezer.png"
     },
     {
-      "name": "deezer_1",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/deezer_1.png"
-    },
-    {
-      "name": "deezer_2",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/deezer_2.png"
-    },
-    {
       "name": "discovery+",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/discovery+.png"
@@ -1946,11 +1376,6 @@
       "name": "douyin_1",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/douyin_1.png"
-    },
-    {
-      "name": "encoreTVB",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/encoreTVB.png"
     },
     {
       "name": "friDay",
@@ -1968,11 +1393,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/iCloud.png"
     },
     {
-      "name": "iQIYI&bilibili",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/iQIYI&bilibili.png"
-    },
-    {
       "name": "iQIYI",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/iQIYI.png"
@@ -1981,11 +1401,6 @@
       "name": "iQIYI_1",
       "set": "color",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/iQIYI_1.png"
-    },
-    {
-      "name": "myTV_SUPER",
-      "set": "color",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/color/myTV_SUPER.png"
     },
     {
       "name": "niconico",
@@ -2461,11 +1876,6 @@
       "name": "Flamingo",
       "set": "dark",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dark/Flamingo.png"
-    },
-    {
-      "name": "ForeignMedia",
-      "set": "dark",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dark/ForeignMedia.png"
     },
     {
       "name": "G-Core_Labs",
@@ -3548,41 +2958,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dark/x5.0.png"
     },
     {
-      "name": "＊0.1",
-      "set": "dark",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dark/＊0.1.png"
-    },
-    {
-      "name": "＊0.3",
-      "set": "dark",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dark/＊0.3.png"
-    },
-    {
-      "name": "＊0.5",
-      "set": "dark",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dark/＊0.5.png"
-    },
-    {
-      "name": "＊0",
-      "set": "dark",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dark/＊0.png"
-    },
-    {
-      "name": "＊1",
-      "set": "dark",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dark/＊1.png"
-    },
-    {
-      "name": "＊2",
-      "set": "dark",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dark/＊2.png"
-    },
-    {
-      "name": "＊3",
-      "set": "dark",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dark/＊3.png"
-    },
-    {
       "name": "africa",
       "set": "dibiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dibiao/africa.png"
@@ -3666,11 +3041,6 @@
       "name": "fortress",
       "set": "dibiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dibiao/fortress.png"
-    },
-    {
-      "name": "globe-flight",
-      "set": "dibiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/dibiao/globe-flight.png"
     },
     {
       "name": "globe",
@@ -4028,11 +3398,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/emby/emby-free.png"
     },
     {
-      "name": "emby-green",
-      "set": "emby",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/emby/emby-green.png"
-    },
-    {
       "name": "emby-magenta",
       "set": "emby",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/emby/emby-magenta.png"
@@ -4103,11 +3468,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/emby/nmg-emby.png"
     },
     {
-      "name": "play-block",
-      "set": "emby",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/emby/play-block.png"
-    },
-    {
       "name": "play-color",
       "set": "emby",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/emby/play-color.png"
@@ -4171,11 +3531,6 @@
       "name": "triangle-color",
       "set": "emby",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/emby/triangle-color.png"
-    },
-    {
-      "name": "triangle-orange",
-      "set": "emby",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/emby/triangle-orange.png"
     },
     {
       "name": "xfemby",
@@ -4251,11 +3606,6 @@
       "name": "pinduoduo",
       "set": "gouwu",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/gouwu/pinduoduo.png"
-    },
-    {
-      "name": "taobao",
-      "set": "gouwu",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/gouwu/taobao.png"
     },
     {
       "name": "xianyu",
@@ -4563,11 +3913,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/cn-3.png"
     },
     {
-      "name": "cn-4",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/cn-4.png"
-    },
-    {
       "name": "cn-5",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/cn-5.png"
@@ -4576,11 +3921,6 @@
       "name": "cn-map-2",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/cn-map-2.png"
-    },
-    {
-      "name": "cn-map-3",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/cn-map-3.png"
     },
     {
       "name": "cn-map",
@@ -4693,11 +4033,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/eg-2.png"
     },
     {
-      "name": "eg",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/eg.png"
-    },
-    {
       "name": "er",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/er.png"
@@ -4726,11 +4061,6 @@
       "name": "eu-2",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/eu-2.png"
-    },
-    {
-      "name": "eu",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/eu.png"
     },
     {
       "name": "fi",
@@ -4881,11 +4211,6 @@
       "name": "hk-3",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/hk-3.png"
-    },
-    {
-      "name": "hk-4",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/hk-4.png"
     },
     {
       "name": "hk-5",
@@ -5051,11 +4376,6 @@
       "name": "kr-2",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/kr-2.png"
-    },
-    {
-      "name": "kr-3",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/kr-3.png"
     },
     {
       "name": "kr-4",
@@ -5508,11 +4828,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/sg-map.png"
     },
     {
-      "name": "sg",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/sg.png"
-    },
-    {
       "name": "si",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/si.png"
@@ -5623,11 +4938,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/th-2.png"
     },
     {
-      "name": "th",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/th.png"
-    },
-    {
       "name": "tibet",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/tibet.png"
@@ -5661,11 +4971,6 @@
       "name": "to",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/to.png"
-    },
-    {
-      "name": "tr-2",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/tr-2.png"
     },
     {
       "name": "tr-3",
@@ -5708,11 +5013,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/tw-map.png"
     },
     {
-      "name": "tw",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/tw.png"
-    },
-    {
       "name": "tz",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/tz.png"
@@ -5731,11 +5031,6 @@
       "name": "un-2",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/un-2.png"
-    },
-    {
-      "name": "un",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/un.png"
     },
     {
       "name": "unknown-012",
@@ -5758,19 +5053,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/unknown-246.png"
     },
     {
-      "name": "us-2",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/us-2.png"
-    },
-    {
       "name": "us-3",
       "set": "guoqi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/us-3.png"
-    },
-    {
-      "name": "us-4",
-      "set": "guoqi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/guoqi/us-4.png"
     },
     {
       "name": "us-5",
@@ -5898,11 +5183,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/jichang/g-green.png"
     },
     {
-      "name": "hook-blue-2",
-      "set": "jichang",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/jichang/hook-blue-2.png"
-    },
-    {
       "name": "hook-blue",
       "set": "jichang",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/jichang/hook-blue.png"
@@ -5981,11 +5261,6 @@
       "name": "tag-4",
       "set": "jichang",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/jichang/tag-4.png"
-    },
-    {
-      "name": "tag-5",
-      "set": "jichang",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/jichang/tag-5.png"
     },
     {
       "name": "tag",
@@ -7083,11 +6358,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Argentina(1).png"
     },
     {
-      "name": "Argentina(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Argentina(2).png"
-    },
-    {
       "name": "Argentina",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Argentina.png"
@@ -7138,11 +6408,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/EuropeanUnion.png"
     },
     {
-      "name": "FederalRepublicofNigeria(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/FederalRepublicofNigeria(1).png"
-    },
-    {
       "name": "FederalRepublicofNigeria(2)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/FederalRepublicofNigeria(2).png"
@@ -7163,16 +6428,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Germany(2).png"
     },
     {
-      "name": "Germany",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Germany.png"
-    },
-    {
-      "name": "Hongkong(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Hongkong(1).png"
-    },
-    {
       "name": "Hongkong(2)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Hongkong(2).png"
@@ -7183,19 +6438,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Hongkong(3).png"
     },
     {
-      "name": "Hongkong",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Hongkong.png"
-    },
-    {
       "name": "India(1)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/India(1).png"
-    },
-    {
-      "name": "India(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/India(2).png"
     },
     {
       "name": "India",
@@ -7273,11 +6518,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Netherlands(2).png"
     },
     {
-      "name": "Netherlands",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Netherlands.png"
-    },
-    {
       "name": "NorthKorea(1)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/NorthKorea(1).png"
@@ -7301,11 +6541,6 @@
       "name": "Poland(3)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Poland(3).png"
-    },
-    {
-      "name": "Poland",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Poland.png"
     },
     {
       "name": "RepublicofthePhilippines(1)",
@@ -7343,11 +6578,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Spain(2).png"
     },
     {
-      "name": "Spain",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Spain.png"
-    },
-    {
       "name": "Thailand(1)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Thailand(1).png"
@@ -7376,11 +6606,6 @@
       "name": "Turkey",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/Turkey.png"
-    },
-    {
-      "name": "US(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/US(1).png"
     },
     {
       "name": "US(2)",
@@ -7428,16 +6653,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/singapore.png"
     },
     {
-      "name": "taiwan(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/taiwan(1).png"
-    },
-    {
-      "name": "taiwan(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/taiwan(2).png"
-    },
-    {
       "name": "taiwan(3)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/taiwan(3).png"
@@ -7446,11 +6661,6 @@
       "name": "taiwan(4)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/taiwan(4).png"
-    },
-    {
-      "name": "taiwan",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/01Country/taiwan.png"
     },
     {
       "name": "Egern",
@@ -7553,11 +6763,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/02ProxySoftLogo/Surge(2).png"
     },
     {
-      "name": "Surge(3)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/02ProxySoftLogo/Surge(3).png"
-    },
-    {
       "name": "Surge(4)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/02ProxySoftLogo/Surge(4).png"
@@ -7633,11 +6838,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/12123.png"
     },
     {
-      "name": "123",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/123.png"
-    },
-    {
       "name": "12306(1)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/12306(1).png"
@@ -7651,11 +6851,6 @@
       "name": "12306",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/12306.png"
-    },
-    {
-      "name": "189",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/189.png"
     },
     {
       "name": "18akmanhua",
@@ -7848,24 +7043,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/alipay.png"
     },
     {
-      "name": "alist(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/alist(1).png"
-    },
-    {
       "name": "alist",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/alist.png"
-    },
-    {
-      "name": "apple(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/apple(1).png"
-    },
-    {
-      "name": "apple",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/apple.png"
     },
     {
       "name": "applefitness+",
@@ -7908,19 +7088,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/bilibili(1).png"
     },
     {
-      "name": "bilibili(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/bilibili(2).png"
-    },
-    {
       "name": "bilibili(3)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/bilibili(3).png"
-    },
-    {
-      "name": "bilibili(4)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/bilibili(4).png"
     },
     {
       "name": "bilibili",
@@ -8198,11 +7368,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/keep(1).png"
     },
     {
-      "name": "keep",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/keep.png"
-    },
-    {
       "name": "kuaishou",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/kuaishou.png"
@@ -8303,29 +7468,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/meituxiuxiu.png"
     },
     {
-      "name": "microsoft(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/microsoft(1).png"
-    },
-    {
-      "name": "microsoft(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/microsoft(2).png"
-    },
-    {
-      "name": "microsoft",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/microsoft.png"
-    },
-    {
       "name": "migushipin(1)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/migushipin(1).png"
-    },
-    {
-      "name": "migushipin",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/migushipin.png"
     },
     {
       "name": "nanguadianying",
@@ -8361,11 +7506,6 @@
       "name": "pCloud",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/pCloud.png"
-    },
-    {
-      "name": "pikpak",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/pikpak.png"
     },
     {
       "name": "pinduoduo(1)",
@@ -8523,11 +7663,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/speedtest.png"
     },
     {
-      "name": "steam(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/steam(1).png"
-    },
-    {
       "name": "steam(2)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/steam(2).png"
@@ -8576,11 +7711,6 @@
       "name": "tengxuntiyu",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/tengxuntiyu.png"
-    },
-    {
-      "name": "testflight(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/03CNSoft/testflight(1).png"
     },
     {
       "name": "testflight(2)",
@@ -9028,11 +8158,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/Googlevoice(1).png"
     },
     {
-      "name": "Googlevoice(black1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/Googlevoice(black1).png"
-    },
-    {
       "name": "Googlevoice",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/Googlevoice.png"
@@ -9333,21 +8458,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/bian.png"
     },
     {
-      "name": "bing(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/bing(1).png"
-    },
-    {
-      "name": "bing(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/bing(2).png"
-    },
-    {
-      "name": "bing(3)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/bing(3).png"
-    },
-    {
       "name": "bing",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/bing.png"
@@ -9366,11 +8476,6 @@
       "name": "bybit",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/bybit.png"
-    },
-    {
-      "name": "chatGPT-green",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/chatGPT-green.png"
     },
     {
       "name": "chatgpt(1)",
@@ -9488,11 +8593,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/disney.png"
     },
     {
-      "name": "docker",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/docker.png"
-    },
-    {
       "name": "dropbox(1)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/dropbox(1).png"
@@ -9506,11 +8606,6 @@
       "name": "emby(1)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/emby(1).png"
-    },
-    {
-      "name": "emby",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/emby.png"
     },
     {
       "name": "epic(1)",
@@ -9538,16 +8633,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/f1.png"
     },
     {
-      "name": "facebook(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/facebook(1).png"
-    },
-    {
-      "name": "facebook(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/facebook(2).png"
-    },
-    {
       "name": "facebook(3)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/facebook(3).png"
@@ -9556,11 +8641,6 @@
       "name": "facebook",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/facebook.png"
-    },
-    {
-      "name": "fan",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/fan.png"
     },
     {
       "name": "gateio",
@@ -9578,11 +8658,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/gemini.png"
     },
     {
-      "name": "github(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/github(1).png"
-    },
-    {
       "name": "github",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/github.png"
@@ -9598,24 +8673,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/gmail(2).png"
     },
     {
-      "name": "gmail",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/gmail.png"
-    },
-    {
-      "name": "google(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/google(1).png"
-    },
-    {
       "name": "google(2)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/google(2).png"
-    },
-    {
-      "name": "google",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/google.png"
     },
     {
       "name": "greencloud",
@@ -9636,16 +8696,6 @@
       "name": "huobi",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/huobi.png"
-    },
-    {
-      "name": "instagram(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/instagram(1).png"
-    },
-    {
-      "name": "instagram(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/instagram(2).png"
     },
     {
       "name": "instagram(3)",
@@ -9718,16 +8768,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/msx.png"
     },
     {
-      "name": "netflix(old)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/netflix(old).png"
-    },
-    {
-      "name": "netflix(red)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/netflix(red).png"
-    },
-    {
       "name": "netflix",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/netflix.png"
@@ -9756,16 +8796,6 @@
       "name": "paga",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/paga.png"
-    },
-    {
-      "name": "paypal(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/paypal(1).png"
-    },
-    {
-      "name": "paypal(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/paypal(2).png"
     },
     {
       "name": "paypal",
@@ -9903,11 +8933,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/talkatone.png"
     },
     {
-      "name": "telegram(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/telegram(1).png"
-    },
-    {
       "name": "telegram(2)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/telegram(2).png"
@@ -9921,11 +8946,6 @@
       "name": "telegram(4)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/telegram(4).png"
-    },
-    {
-      "name": "telegram(blue1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/telegram(blue1).png"
     },
     {
       "name": "telegram",
@@ -9963,11 +8983,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/twitch.png"
     },
     {
-      "name": "twitter(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/twitter(1).png"
-    },
-    {
       "name": "twitter(2)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/twitter(2).png"
@@ -9998,11 +9013,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/whatsapp(1).png"
     },
     {
-      "name": "whatsapp(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/whatsapp(2).png"
-    },
-    {
       "name": "whatsapp",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/whatsapp.png"
@@ -10026,21 +9036,6 @@
       "name": "xbox",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/xbox.png"
-    },
-    {
-      "name": "youtube(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/youtube(1).png"
-    },
-    {
-      "name": "youtube(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/youtube(2).png"
-    },
-    {
-      "name": "youtube(3)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/04ProxySoft/youtube(3).png"
     },
     {
       "name": "youtube(4)",
@@ -10093,19 +9088,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/ad(6).png"
     },
     {
-      "name": "ad(7)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/ad(7).png"
-    },
-    {
       "name": "ad",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/ad.png"
-    },
-    {
-      "name": "blacklist(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/blacklist(1).png"
     },
     {
       "name": "blacklist",
@@ -10113,24 +9098,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/blacklist.png"
     },
     {
-      "name": "chaxun(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/chaxun(2).png"
-    },
-    {
-      "name": "chaxun(3)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/chaxun(3).png"
-    },
-    {
       "name": "chaxun",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/chaxun.png"
-    },
-    {
-      "name": "direct(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/direct(1).png"
     },
     {
       "name": "direct(2)",
@@ -10218,11 +9188,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/lightning(1).png"
     },
     {
-      "name": "lightning(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/lightning(2).png"
-    },
-    {
       "name": "lightning(3)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/lightning(3).png"
@@ -10243,11 +9208,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/lightning(6).png"
     },
     {
-      "name": "lightning",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/lightning.png"
-    },
-    {
       "name": "liuliang(1)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/liuliang(1).png"
@@ -10258,29 +9218,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/liuliang(2).png"
     },
     {
-      "name": "liuliang(3)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/liuliang(3).png"
-    },
-    {
-      "name": "liuliang(4)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/liuliang(4).png"
-    },
-    {
-      "name": "liuliang(5)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/liuliang(5).png"
-    },
-    {
       "name": "liuliang(6)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/liuliang(6).png"
-    },
-    {
-      "name": "liuliang",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/liuliang.png"
     },
     {
       "name": "mail(1)",
@@ -10313,24 +9253,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/play(2).png"
     },
     {
-      "name": "play",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/play.png"
-    },
-    {
-      "name": "quanqiu(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/quanqiu(1).png"
-    },
-    {
       "name": "quanqiu(2)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/quanqiu(2).png"
-    },
-    {
-      "name": "quanqiu(3)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/quanqiu(3).png"
     },
     {
       "name": "quanqiu(4)",
@@ -10338,29 +9263,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/quanqiu(4).png"
     },
     {
-      "name": "quanqiu",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/quanqiu.png"
-    },
-    {
       "name": "qunhuiguanjia",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/qunhuiguanjia.png"
-    },
-    {
-      "name": "rocket(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/rocket(1).png"
-    },
-    {
-      "name": "rocket(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/rocket(2).png"
-    },
-    {
-      "name": "rocket(3)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/05icon/rocket(3).png"
     },
     {
       "name": "rocket(4)",
@@ -11503,11 +10408,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/06jichang/nanoPort.png"
     },
     {
-      "name": "netgoldstar",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/06jichang/netgoldstar.png"
-    },
-    {
       "name": "nfsq",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/06jichang/nfsq.png"
@@ -11786,11 +10686,6 @@
       "name": "suya(1)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/06jichang/suya(1).png"
-    },
-    {
-      "name": "swift",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/06jichang/swift.png"
     },
     {
       "name": "swy",
@@ -12086,11 +10981,6 @@
       "name": "404-emby",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/404-emby.png"
-    },
-    {
-      "name": "69yun(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/69yun(1).png"
     },
     {
       "name": "9club(1)-emby",
@@ -13178,11 +12068,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/efu-emby.png"
     },
     {
-      "name": "egg(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/egg(1).png"
-    },
-    {
       "name": "ember-emby",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/ember-emby.png"
@@ -13858,16 +12743,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/nomaba-emby.png"
     },
     {
-      "name": "now(1)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/now(1).png"
-    },
-    {
-      "name": "now",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/now.png"
-    },
-    {
       "name": "nox-emby",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/nox-emby.png"
@@ -14113,11 +12988,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/saodu-emby.png"
     },
     {
-      "name": "senplayer",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/senplayer.png"
-    },
-    {
       "name": "service-emby",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/service-emby.png"
@@ -14171,51 +13041,6 @@
       "name": "shouhou(10)SNTP-emby",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/shouhou(10)SNTP-emby.png"
-    },
-    {
-      "name": "shouhou(11)SNTP-emby",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/shouhou(11)SNTP-emby.png"
-    },
-    {
-      "name": "shouhou(12)SNTP-emby",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/shouhou(12)SNTP-emby.png"
-    },
-    {
-      "name": "shouhou(13)SNTP-emby",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/shouhou(13)SNTP-emby.png"
-    },
-    {
-      "name": "shouhou(14)SNTP-emby",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/shouhou(14)SNTP-emby.png"
-    },
-    {
-      "name": "shouhou(15)SNTP-emby",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/shouhou(15)SNTP-emby.png"
-    },
-    {
-      "name": "shouhou(16)SNTP-emby",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/shouhou(16)SNTP-emby.png"
-    },
-    {
-      "name": "shouhou(2)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/shouhou(2).png"
-    },
-    {
-      "name": "shouhou(3)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/shouhou(3).png"
-    },
-    {
-      "name": "shouhou(4)",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/shouhou(4).png"
     },
     {
       "name": "shouhou(5)SNTP-emby",
@@ -14301,11 +13126,6 @@
       "name": "star2-emby",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/star2-emby.png"
-    },
-    {
-      "name": "staryuki-emby",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/staryuki-emby.png"
     },
     {
       "name": "suanyixuan-emby",
@@ -14603,11 +13423,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/yourfyting-emby.png"
     },
     {
-      "name": "ytoo",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/ytoo.png"
-    },
-    {
       "name": "yuanwei(1)-emby",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/yuanwei(1)-emby.png"
@@ -14671,11 +13486,6 @@
       "name": "yztcloud(1)",
       "set": "lige",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/yztcloud(1).png"
-    },
-    {
-      "name": "yztcloud",
-      "set": "lige",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/lige/emby/yztcloud.png"
     },
     {
       "name": "zhenying-emby",
@@ -14883,31 +13693,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/bilibili-tv-2.png"
     },
     {
-      "name": "bilibili-tv-3",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/bilibili-tv-3.png"
-    },
-    {
-      "name": "bilibili-tv-4",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/bilibili-tv-4.png"
-    },
-    {
-      "name": "bilibili-tv-5",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/bilibili-tv-5.png"
-    },
-    {
-      "name": "bilibili-tv-6",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/bilibili-tv-6.png"
-    },
-    {
-      "name": "bilibili-tv",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/bilibili-tv.png"
-    },
-    {
       "name": "bilibili-white",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/bilibili-white.png"
@@ -14926,16 +13711,6 @@
       "name": "bones",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/bones.png"
-    },
-    {
-      "name": "cartoon-network",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/cartoon-network.png"
-    },
-    {
-      "name": "channel4",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/channel4.png"
     },
     {
       "name": "clover-works",
@@ -14968,11 +13743,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/dazn-3.png"
     },
     {
-      "name": "dazn",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/dazn.png"
-    },
-    {
       "name": "dc-studios-2",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/dc-studios-2.png"
@@ -14998,11 +13768,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/deezer-3.png"
     },
     {
-      "name": "deezer",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/deezer.png"
-    },
-    {
       "name": "disney-2",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/disney-2.png"
@@ -15016,16 +13781,6 @@
       "name": "disney-castle",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/disney-castle.png"
-    },
-    {
-      "name": "disney-plus-2",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/disney-plus-2.png"
-    },
-    {
-      "name": "disney-plus-3",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/disney-plus-3.png"
     },
     {
       "name": "disney-plus-4",
@@ -15058,16 +13813,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/disney-plus-9.png"
     },
     {
-      "name": "disney-plus",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/disney-plus.png"
-    },
-    {
-      "name": "disney",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/disney.png"
-    },
-    {
       "name": "dreamworks-2",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/dreamworks-2.png"
@@ -15083,39 +13828,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/encore.png"
     },
     {
-      "name": "espn-plus-2",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/espn-plus-2.png"
-    },
-    {
-      "name": "espn-plus-3",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/espn-plus-3.png"
-    },
-    {
-      "name": "espn-plus",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/espn-plus.png"
-    },
-    {
-      "name": "fox",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/fox.png"
-    },
-    {
-      "name": "fubo-tv",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/fubo-tv.png"
-    },
-    {
       "name": "gainax",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/gainax.png"
-    },
-    {
-      "name": "hbo-2",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/hbo-2.png"
     },
     {
       "name": "hbo-3",
@@ -15168,19 +13883,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/hbo-max-2.png"
     },
     {
-      "name": "hbo-max-3",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/hbo-max-3.png"
-    },
-    {
       "name": "hbo-max",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/hbo-max.png"
-    },
-    {
-      "name": "hbo",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/hbo.png"
     },
     {
       "name": "hulu-2",
@@ -15213,19 +13918,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/hulu-7.png"
     },
     {
-      "name": "hulu",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/hulu.png"
-    },
-    {
       "name": "iqiyi-2",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/iqiyi-2.png"
-    },
-    {
-      "name": "iqiyi-3",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/iqiyi-3.png"
     },
     {
       "name": "iqiyi-4",
@@ -15263,11 +13958,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/itv-3.png"
     },
     {
-      "name": "itv",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/itv.png"
-    },
-    {
       "name": "jc-staff",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/jc-staff.png"
@@ -15281,11 +13971,6 @@
       "name": "legendary",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/legendary.png"
-    },
-    {
-      "name": "litv",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/litv.png"
     },
     {
       "name": "mango-tv-2",
@@ -15318,19 +14003,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/marvel-studios.png"
     },
     {
-      "name": "my5",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/my5.png"
-    },
-    {
       "name": "mytv-super",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/mytv-super.png"
-    },
-    {
-      "name": "nbc",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/nbc.png"
     },
     {
       "name": "netease-music-lock",
@@ -15368,11 +14043,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/netflix-4.png"
     },
     {
-      "name": "netflix-5",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/netflix-5.png"
-    },
-    {
       "name": "netflix-6",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/netflix-6.png"
@@ -15398,11 +14068,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/netflix-house.png"
     },
     {
-      "name": "netflix",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/netflix.png"
-    },
-    {
       "name": "paramount-pictures-2",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/paramount-pictures-2.png"
@@ -15416,11 +14081,6 @@
       "name": "paramount-pictures",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/paramount-pictures.png"
-    },
-    {
-      "name": "pbs",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/pbs.png"
     },
     {
       "name": "pixar-2",
@@ -15458,11 +14118,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/production-ig.png"
     },
     {
-      "name": "sling",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/sling.png"
-    },
-    {
       "name": "sony-pictures-2",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/sony-pictures-2.png"
@@ -15483,29 +14138,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/spotify-3.png"
     },
     {
-      "name": "spotify-4",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/spotify-4.png"
-    },
-    {
       "name": "spotify-5",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/spotify-5.png"
-    },
-    {
-      "name": "spotify-6",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/spotify-6.png"
-    },
-    {
-      "name": "spotify",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/spotify.png"
-    },
-    {
-      "name": "starz",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/starz.png"
     },
     {
       "name": "studio-bind",
@@ -15533,11 +14168,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/sunrise.png"
     },
     {
-      "name": "tencent-video-2",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/tencent-video-2.png"
-    },
-    {
       "name": "tencent-video-3",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/tencent-video-3.png"
@@ -15563,16 +14193,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/trigger.png"
     },
     {
-      "name": "tubi",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/tubi.png"
-    },
-    {
-      "name": "twitch",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/twitch.png"
-    },
-    {
       "name": "ufotable",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/ufotable.png"
@@ -15583,59 +14203,14 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/universal.png"
     },
     {
-      "name": "unknown-001",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-001.png"
-    },
-    {
-      "name": "unknown-005",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-005.png"
-    },
-    {
       "name": "unknown-047",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-047.png"
     },
     {
-      "name": "unknown-078",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-078.png"
-    },
-    {
-      "name": "unknown-079",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-079.png"
-    },
-    {
-      "name": "unknown-080",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-080.png"
-    },
-    {
       "name": "unknown-103",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-103.png"
-    },
-    {
-      "name": "unknown-105",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-105.png"
-    },
-    {
-      "name": "unknown-106",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-106.png"
-    },
-    {
-      "name": "unknown-107",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-107.png"
-    },
-    {
-      "name": "unknown-108",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-108.png"
     },
     {
       "name": "unknown-109",
@@ -15648,59 +14223,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-110.png"
     },
     {
-      "name": "unknown-123",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-123.png"
-    },
-    {
-      "name": "unknown-125",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-125.png"
-    },
-    {
-      "name": "unknown-127",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-127.png"
-    },
-    {
-      "name": "unknown-128",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-128.png"
-    },
-    {
-      "name": "unknown-129",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-129.png"
-    },
-    {
-      "name": "unknown-130",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-130.png"
-    },
-    {
       "name": "unknown-131",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-131.png"
-    },
-    {
-      "name": "unknown-137",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-137.png"
-    },
-    {
-      "name": "unknown-138",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-138.png"
-    },
-    {
-      "name": "unknown-139",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-139.png"
-    },
-    {
-      "name": "unknown-164",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-164.png"
     },
     {
       "name": "unknown-167",
@@ -15711,21 +14236,6 @@
       "name": "unknown-172",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-172.png"
-    },
-    {
-      "name": "unknown-174",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-174.png"
-    },
-    {
-      "name": "unknown-175",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-175.png"
-    },
-    {
-      "name": "unknown-176",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/unknown-176.png"
     },
     {
       "name": "walt-disney-pictures-2",
@@ -15813,11 +14323,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/youtube-4.png"
     },
     {
-      "name": "youtube-5",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/youtube-5.png"
-    },
-    {
       "name": "youtube-6",
       "set": "liumeiti",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/youtube-6.png"
@@ -15838,119 +14343,14 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/youtube-9.png"
     },
     {
-      "name": "youtube",
-      "set": "liumeiti",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/liumeiti/youtube.png"
-    },
-    {
       "name": "1panel",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/1panel.png"
     },
     {
-      "name": "5iTV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/5iTV.png"
-    },
-    {
-      "name": "AGA",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/AGA.png"
-    },
-    {
-      "name": "AIA",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/AIA.png"
-    },
-    {
-      "name": "AR",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/AR.png"
-    },
-    {
-      "name": "AU",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/AU.png"
-    },
-    {
-      "name": "AbemaTV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/AbemaTV.png"
-    },
-    {
-      "name": "AdBlack",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/AdBlack.png"
-    },
-    {
-      "name": "AdWhite",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/AdWhite.png"
-    },
-    {
-      "name": "Advertising",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Advertising.png"
-    },
-    {
-      "name": "AfreecaTV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/AfreecaTV.png"
-    },
-    {
-      "name": "Africa_Map",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Africa_Map.png"
-    },
-    {
-      "name": "Airport",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Airport.png"
-    },
-    {
-      "name": "Alibaba",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Alibaba.png"
-    },
-    {
-      "name": "All4",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/All4.png"
-    },
-    {
-      "name": "Amazon",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Amazon.png"
-    },
-    {
-      "name": "Amazon_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Amazon_1.png"
-    },
-    {
       "name": "America",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/America.png"
-    },
-    {
-      "name": "America_Map",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/America_Map.png"
-    },
-    {
-      "name": "AmyTelecom",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/AmyTelecom.png"
-    },
-    {
-      "name": "AmyTelecom_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/AmyTelecom_1.png"
-    },
-    {
-      "name": "Apeach",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apeach.png"
     },
     {
       "name": "AppStore",
@@ -15963,241 +14363,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/AppStore2.png"
     },
     {
-      "name": "Apple_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apple_1.png"
-    },
-    {
-      "name": "Apple_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apple_2.png"
-    },
-    {
-      "name": "Apple_3",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apple_3.png"
-    },
-    {
-      "name": "Apple_Fitness+",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apple_Fitness+.png"
-    },
-    {
-      "name": "Apple_Fitness+_Letter",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apple_Fitness+_Letter.png"
-    },
-    {
-      "name": "Apple_Fitness",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apple_Fitness.png"
-    },
-    {
-      "name": "Apple_Music",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apple_Music.png"
-    },
-    {
-      "name": "Apple_News",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apple_News.png"
-    },
-    {
-      "name": "Apple_TV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apple_TV.png"
-    },
-    {
-      "name": "Apple_TV_Plus",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apple_TV_Plus.png"
-    },
-    {
-      "name": "Apple_Update",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Apple_Update.png"
-    },
-    {
-      "name": "Area",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Area.png"
-    },
-    {
-      "name": "Argentina",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Argentina.png"
-    },
-    {
-      "name": "Asia_Map",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Asia_Map.png"
-    },
-    {
-      "name": "Australia",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Australia.png"
-    },
-    {
-      "name": "Auto",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Auto.png"
-    },
-    {
-      "name": "Available",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Available.png"
-    },
-    {
-      "name": "Available_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Available_1.png"
-    },
-    {
-      "name": "Azure",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Azure.png"
-    },
-    {
-      "name": "BBC_iPlayer",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/BBC_iPlayer.png"
-    },
-    {
-      "name": "BBC_iPlayer_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/BBC_iPlayer_1.png"
-    },
-    {
-      "name": "BBC_iPlayer_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/BBC_iPlayer_2.png"
-    },
-    {
-      "name": "BGP",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/BGP.png"
-    },
-    {
-      "name": "BR",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/BR.png"
-    },
-    {
-      "name": "Back1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Back1.png"
-    },
-    {
-      "name": "Bahamut_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Bahamut_1.png"
-    },
-    {
-      "name": "Bamboo",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Bamboo.png"
-    },
-    {
-      "name": "Blackhole",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Blackhole.png"
-    },
-    {
-      "name": "Blinkload",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Blinkload.png"
-    },
-    {
-      "name": "Blinkload_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Blinkload_1.png"
-    },
-    {
-      "name": "Bookpedia",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Bookpedia.png"
-    },
-    {
-      "name": "BosLife",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/BosLife.png"
-    },
-    {
-      "name": "BosLife_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/BosLife_1.png"
-    },
-    {
-      "name": "Bot",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Bot.png"
-    },
-    {
-      "name": "Brazil",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Brazil.png"
-    },
-    {
-      "name": "Brown",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Brown.png"
-    },
-    {
-      "name": "Bypass",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Bypass.png"
-    },
-    {
-      "name": "CA",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/CA.png"
-    },
-    {
-      "name": "CC",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/CC.png"
-    },
-    {
-      "name": "CN (2)",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/CN (2).png"
-    },
-    {
-      "name": "Canada",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Canada.png"
-    },
-    {
-      "name": "Cat",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Cat.png"
-    },
-    {
-      "name": "Catnet",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Catnet.png"
-    },
-    {
-      "name": "Cellular",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Cellular.png"
-    },
-    {
-      "name": "ChatGPT",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ChatGPT.png"
-    },
-    {
-      "name": "China",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/China.png"
-    },
-    {
-      "name": "China_Map",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/China_Map.png"
-    },
-    {
       "name": "Chinese_media",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Chinese_media.png"
@@ -16208,234 +14373,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Claude.png"
     },
     {
-      "name": "Clubhouse",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Clubhouse.png"
-    },
-    {
-      "name": "Clubhouse_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Clubhouse_1.png"
-    },
-    {
-      "name": "Clubhouse_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Clubhouse_2.png"
-    },
-    {
-      "name": "Copilot",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Copilot.png"
-    },
-    {
-      "name": "CreamData",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/CreamData.png"
-    },
-    {
-      "name": "Cryptocurrency",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Cryptocurrency.png"
-    },
-    {
-      "name": "Cryptocurrency_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Cryptocurrency_1.png"
-    },
-    {
-      "name": "Cryptocurrency_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Cryptocurrency_2.png"
-    },
-    {
-      "name": "Cryptocurrency_3",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Cryptocurrency_3.png"
-    },
-    {
-      "name": "Cydia",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Cydia.png"
-    },
-    {
-      "name": "DAZN",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/DAZN.png"
-    },
-    {
-      "name": "DAZN_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/DAZN_1.png"
-    },
-    {
-      "name": "DAZN_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/DAZN_2.png"
-    },
-    {
-      "name": "DE",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/DE.png"
-    },
-    {
-      "name": "Daily",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Daily.png"
-    },
-    {
-      "name": "Dinosaur",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Dinosaur.png"
-    },
-    {
-      "name": "Discord (2)",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Discord (2).png"
-    },
-    {
-      "name": "Disney+",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Disney+.png"
-    },
-    {
-      "name": "Disney+_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Disney+_2.png"
-    },
-    {
-      "name": "Disney",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Disney.png"
-    },
-    {
-      "name": "Domestic",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Domestic.png"
-    },
-    {
-      "name": "DomesticMedia",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/DomesticMedia.png"
-    },
-    {
-      "name": "Download",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Download.png"
-    },
-    {
-      "name": "Drill",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Drill.png"
-    },
-    {
-      "name": "EG",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/EG.png"
-    },
-    {
-      "name": "ESPN+",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ESPN+.png"
-    },
-    {
-      "name": "ESPN+_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ESPN+_1.png"
-    },
-    {
-      "name": "ESPN+_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ESPN+_2.png"
-    },
-    {
-      "name": "EU",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/EU.png"
-    },
-    {
-      "name": "Egypt",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Egypt.png"
-    },
-    {
-      "name": "Epic_Games",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Epic_Games.png"
-    },
-    {
-      "name": "Europe_Map",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Europe_Map.png"
-    },
-    {
       "name": "European",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/European.png"
-    },
-    {
-      "name": "European_Union",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/European_Union.png"
-    },
-    {
-      "name": "FI",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/FI.png"
-    },
-    {
-      "name": "FOX",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/FOX.png"
-    },
-    {
-      "name": "FR",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/FR.png"
-    },
-    {
-      "name": "Filter",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Filter.png"
-    },
-    {
-      "name": "Final_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Final_1.png"
-    },
-    {
-      "name": "Find_My",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Find_My.png"
-    },
-    {
-      "name": "Finland",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Finland.png"
-    },
-    {
-      "name": "Flamingo",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Flamingo.png"
-    },
-    {
-      "name": "ForeignMedia",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ForeignMedia.png"
-    },
-    {
-      "name": "France",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/France.png"
-    },
-    {
-      "name": "Fries",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Fries.png"
-    },
-    {
-      "name": "Frog",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Frog.png"
     },
     {
       "name": "GFW",
@@ -16443,209 +14383,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/GFW.png"
     },
     {
-      "name": "GIA",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/GIA.png"
-    },
-    {
-      "name": "Game (2)",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Game (2).png"
-    },
-    {
-      "name": "Germany",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Germany.png"
-    },
-    {
-      "name": "GitHub (2)",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/GitHub (2).png"
-    },
-    {
-      "name": "GitHub_Letter",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/GitHub_Letter.png"
-    },
-    {
-      "name": "Global (2)",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Global (2).png"
-    },
-    {
-      "name": "Gmail",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Gmail.png"
-    },
-    {
-      "name": "Google",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Google.png"
-    },
-    {
-      "name": "Google_Drive",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Google_Drive.png"
-    },
-    {
-      "name": "Google_Opinion_Rewards",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Google_Opinion_Rewards.png"
-    },
-    {
-      "name": "Google_Search",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Google_Search.png"
-    },
-    {
-      "name": "HBO",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/HBO.png"
-    },
-    {
-      "name": "HBO_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/HBO_1.png"
-    },
-    {
-      "name": "HBO_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/HBO_2.png"
-    },
-    {
-      "name": "HBO_GO",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/HBO_GO.png"
-    },
-    {
-      "name": "HBO_GO_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/HBO_GO_1.png"
-    },
-    {
-      "name": "HBO_GO_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/HBO_GO_2.png"
-    },
-    {
-      "name": "HBO_Max",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/HBO_Max.png"
-    },
-    {
-      "name": "HC",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/HC.png"
-    },
-    {
-      "name": "HK",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/HK.png"
-    },
-    {
-      "name": "HKMTMedia",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/HKMTMedia.png"
-    },
-    {
-      "name": "Heart",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Heart.png"
-    },
-    {
-      "name": "Hijacking",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Hijacking.png"
-    },
-    {
-      "name": "Hong_Kong",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Hong_Kong.png"
-    },
-    {
       "name": "Hongkong",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Hongkong.png"
-    },
-    {
-      "name": "Hulu",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Hulu.png"
-    },
-    {
-      "name": "Hulu_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Hulu_1.png"
-    },
-    {
-      "name": "IEPL",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/IEPL.png"
-    },
-    {
-      "name": "IN",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/IN.png"
-    },
-    {
-      "name": "IPLC",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/IPLC.png"
-    },
-    {
-      "name": "ITV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ITV.png"
-    },
-    {
-      "name": "ITV_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ITV_1.png"
-    },
-    {
-      "name": "ITV_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ITV_2.png"
-    },
-    {
-      "name": "India",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/India.png"
-    },
-    {
-      "name": "Infuse",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Infuse.png"
-    },
-    {
-      "name": "Infuse_7",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Infuse_7.png"
-    },
-    {
-      "name": "Ingress",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Ingress.png"
-    },
-    {
-      "name": "Instagram _1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Instagram _1.png"
-    },
-    {
-      "name": "JOOX",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/JOOX.png"
-    },
-    {
-      "name": "JP",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/JP.png"
-    },
-    {
-      "name": "Japan",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Japan.png"
     },
     {
       "name": "Japan_1",
@@ -16658,269 +14398,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/JavSP.png"
     },
     {
-      "name": "KKBOX",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/KKBOX.png"
-    },
-    {
-      "name": "KKTV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/KKTV.png"
-    },
-    {
-      "name": "KR",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/KR.png"
-    },
-    {
-      "name": "Kakao",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Kakao.png"
-    },
-    {
       "name": "Korea",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Korea.png"
-    },
-    {
-      "name": "Korea_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Korea_1.png"
-    },
-    {
-      "name": "LA",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/LA.png"
-    },
-    {
-      "name": "LA_Map",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/LA_Map.png"
-    },
-    {
-      "name": "LOL",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/LOL.png"
-    },
-    {
-      "name": "Lab",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Lab.png"
-    },
-    {
-      "name": "Lambda",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Lambda.png"
-    },
-    {
-      "name": "League_of_Legends",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/League_of_Legends.png"
-    },
-    {
-      "name": "LiTV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/LiTV.png"
-    },
-    {
-      "name": "LineTV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/LineTV.png"
-    },
-    {
-      "name": "Line_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Line_1.png"
-    },
-    {
-      "name": "LinkCube",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/LinkCube.png"
-    },
-    {
-      "name": "Linkedin",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Linkedin.png"
-    },
-    {
-      "name": "Lock",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Lock.png"
-    },
-    {
-      "name": "Loop",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Loop.png"
-    },
-    {
-      "name": "Luffy",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Luffy.png"
-    },
-    {
-      "name": "MO",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/MO.png"
-    },
-    {
-      "name": "MY",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/MY.png"
-    },
-    {
-      "name": "Macao",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Macao.png"
-    },
-    {
-      "name": "Magic",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Magic.png"
-    },
-    {
-      "name": "Mail",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Mail.png"
-    },
-    {
-      "name": "Malaysia",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Malaysia.png"
-    },
-    {
-      "name": "Media (2)",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Media (2).png"
-    },
-    {
-      "name": "Mickey",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Mickey.png"
-    },
-    {
-      "name": "Mouse",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Mouse.png"
-    },
-    {
-      "name": "Music_Enhance",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Music_Enhance.png"
-    },
-    {
-      "name": "My5",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/My5.png"
-    },
-    {
-      "name": "NBA",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/NBA.png"
-    },
-    {
-      "name": "NBC",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/NBC.png"
-    },
-    {
-      "name": "Naiko",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Naiko.png"
-    },
-    {
-      "name": "Netease_Music",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Netease_Music.png"
-    },
-    {
-      "name": "Netease_Music_Unlock",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Netease_Music_Unlock.png"
-    },
-    {
-      "name": "Netflix",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Netflix.png"
-    },
-    {
-      "name": "Netflix_Letter",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Netflix_Letter.png"
-    },
-    {
-      "name": "Nfcloud",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Nfcloud.png"
-    },
-    {
-      "name": "Ninja",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Ninja.png"
-    },
-    {
-      "name": "Nintendo",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Nintendo.png"
-    },
-    {
-      "name": "Notion",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Notion.png"
-    },
-    {
-      "name": "Null_Nation",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Null_Nation.png"
-    },
-    {
-      "name": "Oceania_Map",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Oceania_Map.png"
-    },
-    {
-      "name": "Ox",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Ox.png"
-    },
-    {
-      "name": "PBS",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/PBS.png"
-    },
-    {
-      "name": "PH",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/PH.png"
-    },
-    {
-      "name": "Panda",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Panda.png"
-    },
-    {
-      "name": "Pandora",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Pandora.png"
-    },
-    {
-      "name": "Paramount",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Paramount.png"
-    },
-    {
-      "name": "Peacock",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Peacock.png"
-    },
-    {
-      "name": "Peacock_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Peacock_1.png"
-    },
-    {
-      "name": "Peacock_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Peacock_2.png"
     },
     {
       "name": "Perplexity",
@@ -16928,109 +14408,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Perplexity.png"
     },
     {
-      "name": "Philippines",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Philippines.png"
-    },
-    {
-      "name": "Pig",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Pig.png"
-    },
-    {
       "name": "Pikpak",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Pikpak.png"
-    },
-    {
-      "name": "Pirate_Nation",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Pirate_Nation.png"
-    },
-    {
-      "name": "PlayStation",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/PlayStation.png"
-    },
-    {
-      "name": "PlayStation_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/PlayStation_1.png"
-    },
-    {
-      "name": "Pornhub",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Pornhub.png"
-    },
-    {
-      "name": "Pornhub_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Pornhub_1.png"
-    },
-    {
-      "name": "Pornhub_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Pornhub_2.png"
-    },
-    {
-      "name": "PostBox",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/PostBox.png"
-    },
-    {
-      "name": "PostBox_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/PostBox_1.png"
-    },
-    {
-      "name": "Prime_Video",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Prime_Video.png"
-    },
-    {
-      "name": "Prime_Video_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Prime_Video_1.png"
-    },
-    {
-      "name": "Prime_Video_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Prime_Video_2.png"
-    },
-    {
-      "name": "Puzzle",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Puzzle.png"
-    },
-    {
-      "name": "QQ",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/QQ.png"
-    },
-    {
-      "name": "Quantumult_X",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Quantumult_X.png"
-    },
-    {
-      "name": "Qure",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Qure.png"
-    },
-    {
-      "name": "RU",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/RU.png"
-    },
-    {
-      "name": "Rainbow",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Rainbow.png"
-    },
-    {
-      "name": "Rainbow_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Rainbow_1.png"
     },
     {
       "name": "Reddit",
@@ -17038,219 +14418,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Reddit.png"
     },
     {
-      "name": "Reject",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Reject.png"
-    },
-    {
-      "name": "Renzhe",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Renzhe.png"
-    },
-    {
-      "name": "Ring",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Ring.png"
-    },
-    {
-      "name": "Rocket",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Rocket.png"
-    },
-    {
-      "name": "Round_Robin",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Round_Robin.png"
-    },
-    {
-      "name": "Round_Robin_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Round_Robin_1.png"
-    },
-    {
-      "name": "Russia",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Russia.png"
-    },
-    {
-      "name": "Ryan",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Ryan.png"
-    },
-    {
-      "name": "SG",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/SG.png"
-    },
-    {
-      "name": "SSID",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/SSID.png"
-    },
-    {
-      "name": "SSID_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/SSID_1.png"
-    },
-    {
-      "name": "SSL",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/SSL.png"
-    },
-    {
-      "name": "STARZ",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/STARZ.png"
-    },
-    {
-      "name": "Scholar",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Scholar.png"
-    },
-    {
-      "name": "Server",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Server.png"
-    },
-    {
-      "name": "Singapore (2)",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Singapore (2).png"
-    },
-    {
       "name": "Singapore",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Singapore.png"
-    },
-    {
-      "name": "Siri",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Siri.png"
-    },
-    {
-      "name": "Sling_TV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Sling_TV.png"
-    },
-    {
-      "name": "Spark",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Spark.png"
-    },
-    {
-      "name": "Speedtest (2)",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Speedtest (2).png"
-    },
-    {
-      "name": "Spotify",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Spotify.png"
-    },
-    {
-      "name": "Stack",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Stack.png"
-    },
-    {
-      "name": "Star+",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Star+.png"
-    },
-    {
-      "name": "Star",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Star.png"
-    },
-    {
-      "name": "Star_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Star_1.png"
-    },
-    {
-      "name": "Star_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Star_2.png"
-    },
-    {
-      "name": "Static",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Static.png"
-    },
-    {
-      "name": "Static_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Static_1.png"
-    },
-    {
-      "name": "Steam_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Steam_1.png"
-    },
-    {
-      "name": "Streaming!CN",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Streaming!CN.png"
-    },
-    {
-      "name": "Streaming",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Streaming.png"
-    },
-    {
-      "name": "StreamingCN",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/StreamingCN.png"
-    },
-    {
-      "name": "StreamingSE",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/StreamingSE.png"
-    },
-    {
-      "name": "TAG",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TAG.png"
-    },
-    {
-      "name": "TH",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TH.png"
-    },
-    {
-      "name": "TIDAL",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TIDAL.png"
-    },
-    {
-      "name": "TIDAL_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TIDAL_1.png"
-    },
-    {
-      "name": "TIDAL_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TIDAL_2.png"
-    },
-    {
-      "name": "TR",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TR.png"
-    },
-    {
-      "name": "TVB",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TVB.png"
-    },
-    {
-      "name": "TW",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TW.png"
-    },
-    {
-      "name": "Taiwan",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Taiwan.png"
     },
     {
       "name": "Taiwan_China",
@@ -17258,249 +14428,14 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Taiwan_China.png"
     },
     {
-      "name": "Taobao",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Taobao.png"
-    },
-    {
-      "name": "Telegram_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Telegram_1.png"
-    },
-    {
-      "name": "Telegram_X",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Telegram_X.png"
-    },
-    {
-      "name": "TestFlight",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TestFlight.png"
-    },
-    {
-      "name": "TestFlight_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TestFlight_1.png"
-    },
-    {
-      "name": "TestFlight_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TestFlight_2.png"
-    },
-    {
-      "name": "Thailand",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Thailand.png"
-    },
-    {
-      "name": "TikTok_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TikTok_1.png"
-    },
-    {
-      "name": "TikTok_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/TikTok_2.png"
-    },
-    {
-      "name": "Tubi",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Tubi.png"
-    },
-    {
-      "name": "Turkey",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Turkey.png"
-    },
-    {
-      "name": "Twitch",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Twitch.png"
-    },
-    {
-      "name": "Twitter",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Twitter.png"
-    },
-    {
-      "name": "UA",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/UA.png"
-    },
-    {
-      "name": "UK",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/UK.png"
-    },
-    {
-      "name": "ULB",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ULB.png"
-    },
-    {
-      "name": "ULB_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ULB_1.png"
-    },
-    {
-      "name": "UN",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/UN.png"
-    },
-    {
-      "name": "US",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/US.png"
-    },
-    {
       "name": "Ubisoft",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Ubisoft.png"
     },
     {
-      "name": "Ukraine",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Ukraine.png"
-    },
-    {
-      "name": "United_Kingdom",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/United_Kingdom.png"
-    },
-    {
-      "name": "United_Nations",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/United_Nations.png"
-    },
-    {
-      "name": "United_States",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/United_States.png"
-    },
-    {
-      "name": "United_States_Map",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/United_States_Map.png"
-    },
-    {
-      "name": "Unlock",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Unlock.png"
-    },
-    {
-      "name": "VIP",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/VIP.png"
-    },
-    {
-      "name": "Vimeo",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Vimeo.png"
-    },
-    {
-      "name": "Viu",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Viu.png"
-    },
-    {
-      "name": "ViuTV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ViuTV.png"
-    },
-    {
-      "name": "Want_Want",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Want_Want.png"
-    },
-    {
-      "name": "Want_Want_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Want_Want_1.png"
-    },
-    {
-      "name": "WeChat",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/WeChat.png"
-    },
-    {
-      "name": "WeTV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/WeTV.png"
-    },
-    {
-      "name": "WeTV_Letter",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/WeTV_Letter.png"
-    },
-    {
-      "name": "Weibo",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Weibo.png"
-    },
-    {
-      "name": "WiFi",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/WiFi.png"
-    },
-    {
-      "name": "Windows",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Windows.png"
-    },
-    {
-      "name": "Windows_11",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Windows_11.png"
-    },
-    {
-      "name": "World_Map",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/World_Map.png"
-    },
-    {
-      "name": "X",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/X.png"
-    },
-    {
-      "name": "Xbox",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Xbox.png"
-    },
-    {
-      "name": "Yahoo",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Yahoo.png"
-    },
-    {
-      "name": "Yahoo_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/Yahoo_1.png"
-    },
-    {
-      "name": "YouTube_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/YouTube_1.png"
-    },
-    {
-      "name": "YouTube_Letter",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/YouTube_Letter.png"
-    },
-    {
-      "name": "YouTube_Music",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/YouTube_Music.png"
-    },
-    {
       "name": "adguard",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/adguard.png"
-    },
-    {
-      "name": "ai",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ai.png"
     },
     {
       "name": "ai2",
@@ -17553,34 +14488,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/bahamut.png"
     },
     {
-      "name": "bilibili (2)",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/bilibili (2).png"
-    },
-    {
       "name": "bilibili",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/bilibili.png"
-    },
-    {
-      "name": "bilibili_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/bilibili_1.png"
-    },
-    {
-      "name": "bilibili_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/bilibili_2.png"
-    },
-    {
-      "name": "bilibili_3",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/bilibili_3.png"
-    },
-    {
-      "name": "bilibili_4",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/bilibili_4.png"
     },
     {
       "name": "bilibilit",
@@ -17663,29 +14573,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/deepseek.png"
     },
     {
-      "name": "deezer",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/deezer.png"
-    },
-    {
-      "name": "deezer_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/deezer_1.png"
-    },
-    {
-      "name": "deezer_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/deezer_2.png"
-    },
-    {
       "name": "direct",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/direct.png"
-    },
-    {
-      "name": "direct2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/direct2.png"
     },
     {
       "name": "discord",
@@ -17693,24 +14583,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/discord.png"
     },
     {
-      "name": "discovery+",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/discovery+.png"
-    },
-    {
       "name": "disneyplus",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/disneyplus.png"
-    },
-    {
-      "name": "emby",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/emby.png"
-    },
-    {
-      "name": "encoreTVB",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/encoreTVB.png"
     },
     {
       "name": "endless",
@@ -17738,11 +14613,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/fcm.png"
     },
     {
-      "name": "final",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/final.png"
-    },
-    {
       "name": "flclash-mini",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/flclash-mini.png"
@@ -17756,16 +14626,6 @@
       "name": "free",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/free.png"
-    },
-    {
-      "name": "friDay",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/friDay.png"
-    },
-    {
-      "name": "fuboTV",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/fuboTV.png"
     },
     {
       "name": "game",
@@ -17806,26 +14666,6 @@
       "name": "homebox",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/homebox.png"
-    },
-    {
-      "name": "iCloud",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/iCloud.png"
-    },
-    {
-      "name": "iQIYI&bilibili",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/iQIYI&bilibili.png"
-    },
-    {
-      "name": "iQIYI",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/iQIYI.png"
-    },
-    {
-      "name": "iQIYI_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/iQIYI_1.png"
     },
     {
       "name": "instagram",
@@ -17878,11 +14718,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/mihomo.png"
     },
     {
-      "name": "myTV_SUPER",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/myTV_SUPER.png"
-    },
-    {
       "name": "network",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/network.png"
@@ -17893,34 +14728,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/networktest.png"
     },
     {
-      "name": "niconico",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/niconico.png"
-    },
-    {
-      "name": "niconico_1",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/niconico_1.png"
-    },
-    {
-      "name": "niconico_2",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/niconico_2.png"
-    },
-    {
       "name": "nikki-mini",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/nikki-mini.png"
-    },
-    {
-      "name": "nowe",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/nowe.png"
-    },
-    {
-      "name": "onedrive",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/onedrive.png"
     },
     {
       "name": "openclash-mini",
@@ -17936,11 +14746,6 @@
       "name": "opnsense",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/opnsense.png"
-    },
-    {
-      "name": "other",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/other.png"
     },
     {
       "name": "pass",
@@ -17973,11 +14778,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/private_node.png"
     },
     {
-      "name": "proxy",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/proxy.png"
-    },
-    {
       "name": "pve",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/pve.png"
@@ -18001,11 +14801,6 @@
       "name": "speedtest",
       "set": "mihomo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/speedtest.png"
-    },
-    {
-      "name": "ssLinks",
-      "set": "mihomo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mihomo/ssLinks.png"
     },
     {
       "name": "stash-mini",
@@ -18588,11 +15383,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/Flamingo.png"
     },
     {
-      "name": "ForeignMedia",
-      "set": "mini",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/ForeignMedia.png"
-    },
-    {
       "name": "Fries",
       "set": "mini",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/Fries.png"
@@ -18836,11 +15626,6 @@
       "name": "Korea",
       "set": "mini",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/Korea.png"
-    },
-    {
-      "name": "LA",
-      "set": "mini",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/LA.png"
     },
     {
       "name": "LA_Map",
@@ -19126,11 +15911,6 @@
       "name": "PlayStation",
       "set": "mini",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/PlayStation.png"
-    },
-    {
-      "name": "PlayStation_1",
-      "set": "mini",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/PlayStation_1.png"
     },
     {
       "name": "Pornhub",
@@ -19831,46 +16611,6 @@
       "name": "x4.0",
       "set": "mini",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/x4.0.png"
-    },
-    {
-      "name": "x5.0",
-      "set": "mini",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/x5.0.png"
-    },
-    {
-      "name": "＊0.1",
-      "set": "mini",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/＊0.1.png"
-    },
-    {
-      "name": "＊0.3",
-      "set": "mini",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/＊0.3.png"
-    },
-    {
-      "name": "＊0.5",
-      "set": "mini",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/＊0.5.png"
-    },
-    {
-      "name": "＊0",
-      "set": "mini",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/＊0.png"
-    },
-    {
-      "name": "＊1",
-      "set": "mini",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/＊1.png"
-    },
-    {
-      "name": "＊2",
-      "set": "mini",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/＊2.png"
-    },
-    {
-      "name": "＊3",
-      "set": "mini",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/mini/＊3.png"
     },
     {
       "name": "Anthropic",
@@ -21373,11 +18113,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ad-block-2.png"
     },
     {
-      "name": "ad-block-3",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ad-block-3.png"
-    },
-    {
       "name": "ad-block-4",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ad-block-4.png"
@@ -21388,44 +18123,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ad-block-5.png"
     },
     {
-      "name": "ad-block-6",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ad-block-6.png"
-    },
-    {
-      "name": "ad-block-7",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ad-block-7.png"
-    },
-    {
-      "name": "ad-block-8",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ad-block-8.png"
-    },
-    {
-      "name": "ad-block-9",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ad-block-9.png"
-    },
-    {
-      "name": "ad-block",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ad-block.png"
-    },
-    {
       "name": "adblock-plus",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/adblock-plus.png"
-    },
-    {
-      "name": "aga",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/aga.png"
-    },
-    {
-      "name": "aia",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/aia.png"
     },
     {
       "name": "aox-js-2",
@@ -21436,11 +18136,6 @@
       "name": "aox-js",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/aox-js.png"
-    },
-    {
-      "name": "au",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/au.png"
     },
     {
       "name": "avatar-2",
@@ -21613,34 +18308,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/balloon.png"
     },
     {
-      "name": "bars-2",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/bars-2.png"
-    },
-    {
-      "name": "bars-3",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/bars-3.png"
-    },
-    {
       "name": "bars",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/bars.png"
-    },
-    {
-      "name": "bgp",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/bgp.png"
-    },
-    {
-      "name": "br",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/br.png"
-    },
-    {
-      "name": "ca",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ca.png"
     },
     {
       "name": "cat-2",
@@ -21713,11 +18383,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/cloud-6.png"
     },
     {
-      "name": "cloud-7",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/cloud-7.png"
-    },
-    {
       "name": "cloud-loop",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/cloud-loop.png"
@@ -21738,19 +18403,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/cnix.png"
     },
     {
-      "name": "compass-2",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/compass-2.png"
-    },
-    {
       "name": "compass",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/compass.png"
-    },
-    {
-      "name": "crown",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/crown.png"
     },
     {
       "name": "dia",
@@ -21788,11 +18443,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/download-2.png"
     },
     {
-      "name": "download",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/download.png"
-    },
-    {
       "name": "dragon",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/dragon.png"
@@ -21811,21 +18461,6 @@
       "name": "equalizer",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/equalizer.png"
-    },
-    {
-      "name": "fast-forward",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/fast-forward.png"
-    },
-    {
-      "name": "flask",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/flask.png"
-    },
-    {
-      "name": "gia",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/gia.png"
     },
     {
       "name": "github-10",
@@ -21893,19 +18528,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/github-9.png"
     },
     {
-      "name": "github",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/github.png"
-    },
-    {
       "name": "globe-2",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/globe-2.png"
-    },
-    {
-      "name": "globe-3",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/globe-3.png"
     },
     {
       "name": "globe-4",
@@ -21933,11 +18558,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/infinity-2.png"
     },
     {
-      "name": "infinity-3",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/infinity-3.png"
-    },
-    {
       "name": "infinity-4",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/infinity-4.png"
@@ -21946,21 +18566,6 @@
       "name": "infinity-5",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/infinity-5.png"
-    },
-    {
-      "name": "infinity",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/infinity.png"
-    },
-    {
-      "name": "ip-pin",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ip-pin.png"
-    },
-    {
-      "name": "iplc",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/iplc.png"
     },
     {
       "name": "keypad",
@@ -22013,19 +18618,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/lightning-3.png"
     },
     {
-      "name": "lightning-4",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/lightning-4.png"
-    },
-    {
       "name": "lightning",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/lightning.png"
-    },
-    {
-      "name": "link",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/link.png"
     },
     {
       "name": "list-2",
@@ -22038,44 +18633,14 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/list-3.png"
     },
     {
-      "name": "list-star",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/list-star.png"
-    },
-    {
       "name": "list",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/list.png"
     },
     {
-      "name": "lock-open",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/lock-open.png"
-    },
-    {
-      "name": "lock",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/lock.png"
-    },
-    {
-      "name": "magic-wand",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/magic-wand.png"
-    },
-    {
-      "name": "minus",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/minus.png"
-    },
-    {
       "name": "molecule",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/molecule.png"
-    },
-    {
-      "name": "mouse",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/mouse.png"
     },
     {
       "name": "oracle",
@@ -22088,19 +18653,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/orb.png"
     },
     {
-      "name": "package",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/package.png"
-    },
-    {
       "name": "paper-plane-2",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/paper-plane-2.png"
-    },
-    {
-      "name": "paper-plane-3",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/paper-plane-3.png"
     },
     {
       "name": "paper-plane",
@@ -22116,11 +18671,6 @@
       "name": "propeller",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/propeller.png"
-    },
-    {
-      "name": "pulse-2",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/pulse-2.png"
     },
     {
       "name": "pulse",
@@ -22148,11 +18698,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/red-dust.png"
     },
     {
-      "name": "refresh",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/refresh.png"
-    },
-    {
       "name": "ring",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ring.png"
@@ -22178,11 +18723,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/rocket-5.png"
     },
     {
-      "name": "rocket-6",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/rocket-6.png"
-    },
-    {
       "name": "rocket-7",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/rocket-7.png"
@@ -22196,16 +18736,6 @@
       "name": "rocket",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/rocket.png"
-    },
-    {
-      "name": "router",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/router.png"
-    },
-    {
-      "name": "ru",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/ru.png"
     },
     {
       "name": "s-loop",
@@ -22223,19 +18753,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/search-2.png"
     },
     {
-      "name": "search-3",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/search-3.png"
-    },
-    {
       "name": "search",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/search.png"
-    },
-    {
-      "name": "shield-2",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/shield-2.png"
     },
     {
       "name": "shield-check-2",
@@ -22248,49 +18768,14 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/shield-check-3.png"
     },
     {
-      "name": "shield-check-4",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/shield-check-4.png"
-    },
-    {
       "name": "shield-check",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/shield-check.png"
     },
     {
-      "name": "shield-lightning",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/shield-lightning.png"
-    },
-    {
       "name": "shield",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/shield.png"
-    },
-    {
-      "name": "shuffle",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/shuffle.png"
-    },
-    {
-      "name": "signal-bars",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/signal-bars.png"
-    },
-    {
-      "name": "signal",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/signal.png"
-    },
-    {
-      "name": "speedometer-2",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/speedometer-2.png"
-    },
-    {
-      "name": "speedometer",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/speedometer.png"
     },
     {
       "name": "sphere",
@@ -22301,16 +18786,6 @@
       "name": "spiral",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/spiral.png"
-    },
-    {
-      "name": "star",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/star.png"
-    },
-    {
-      "name": "target",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/target.png"
     },
     {
       "name": "terminal",
@@ -22353,11 +18828,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/triangle-4.png"
     },
     {
-      "name": "triangle-5",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/triangle-5.png"
-    },
-    {
       "name": "triangle-6",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/triangle-6.png"
@@ -22388,19 +18858,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/unknown-001.png"
     },
     {
-      "name": "unknown-019",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/unknown-019.png"
-    },
-    {
       "name": "unknown-042",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/unknown-042.png"
-    },
-    {
-      "name": "unknown-095",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/unknown-095.png"
     },
     {
       "name": "unknown-115",
@@ -22421,11 +18881,6 @@
       "name": "unknown-196",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/unknown-196.png"
-    },
-    {
-      "name": "unknown-200",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/unknown-200.png"
     },
     {
       "name": "unknown-201",
@@ -22453,11 +18908,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/wheel.png"
     },
     {
-      "name": "wifi-2",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/wifi-2.png"
-    },
-    {
       "name": "wifi",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/wifi.png"
@@ -22466,11 +18916,6 @@
       "name": "windows-2",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/windows-2.png"
-    },
-    {
-      "name": "windows",
-      "set": "proxy",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/windows.png"
     },
     {
       "name": "x",
@@ -22486,11 +18931,6 @@
       "name": "reka",
       "set": "proxy",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/proxy/reka.png"
-    },
-    {
-      "name": "activity-rings",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/activity-rings.png"
     },
     {
       "name": "airbnb",
@@ -22518,16 +18958,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/ampersand.png"
     },
     {
-      "name": "app-store-2",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/app-store-2.png"
-    },
-    {
-      "name": "app-store",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/app-store.png"
-    },
-    {
       "name": "apple-2",
       "set": "ruanjian",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/apple-2.png"
@@ -22541,11 +18971,6 @@
       "name": "apple-4",
       "set": "ruanjian",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/apple-4.png"
-    },
-    {
-      "name": "apple-5",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/apple-5.png"
     },
     {
       "name": "apple-6",
@@ -22566,11 +18991,6 @@
       "name": "apple-music",
       "set": "ruanjian",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/apple-music.png"
-    },
-    {
-      "name": "apple-retro-2",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/apple-retro-2.png"
     },
     {
       "name": "apple-retro",
@@ -22643,11 +19063,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/bii5.png"
     },
     {
-      "name": "bolt-lines",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/bolt-lines.png"
-    },
-    {
       "name": "bolt",
       "set": "ruanjian",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/bolt.png"
@@ -22686,11 +19101,6 @@
       "name": "cat-line",
       "set": "ruanjian",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/cat-line.png"
-    },
-    {
-      "name": "character-face",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/character-face.png"
     },
     {
       "name": "chat-double",
@@ -22803,11 +19213,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/gauge.png"
     },
     {
-      "name": "gift-face",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/gift-face.png"
-    },
-    {
       "name": "github",
       "set": "ruanjian",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/github.png"
@@ -22846,11 +19251,6 @@
       "name": "google",
       "set": "ruanjian",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/google.png"
-    },
-    {
-      "name": "green-dot",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/green-dot.png"
     },
     {
       "name": "group",
@@ -22988,11 +19388,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/linkedin.png"
     },
     {
-      "name": "list-green",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/list-green.png"
-    },
-    {
       "name": "map-display",
       "set": "ruanjian",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/map-display.png"
@@ -23036,11 +19431,6 @@
       "name": "network-cloud",
       "set": "ruanjian",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/network-cloud.png"
-    },
-    {
-      "name": "network-globe",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/network-globe.png"
     },
     {
       "name": "opera",
@@ -23103,24 +19493,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/pinwheel.png"
     },
     {
-      "name": "play-black-filled",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/play-black-filled.png"
-    },
-    {
-      "name": "play-black",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/play-black.png"
-    },
-    {
       "name": "play-color",
       "set": "ruanjian",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/play-color.png"
-    },
-    {
-      "name": "play-red",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/play-red.png"
     },
     {
       "name": "play",
@@ -23308,11 +19683,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/wai-mai.png"
     },
     {
-      "name": "waveform-green",
-      "set": "ruanjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/waveform-green.png"
-    },
-    {
       "name": "web-cut",
       "set": "ruanjian",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/web-cut.png"
@@ -23368,11 +19738,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/ruanjian/zhihu.png"
     },
     {
-      "name": "asterisk-green",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/asterisk-green.png"
-    },
-    {
       "name": "city-buildings",
       "set": "shejiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/city-buildings.png"
@@ -23383,19 +19748,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/diamond-pink.png"
     },
     {
-      "name": "discord",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/discord.png"
-    },
-    {
       "name": "facebook-2",
       "set": "shejiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/facebook-2.png"
-    },
-    {
-      "name": "facebook-3",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/facebook-3.png"
     },
     {
       "name": "facebook",
@@ -23421,16 +19776,6 @@
       "name": "instagram-3",
       "set": "shejiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/instagram-3.png"
-    },
-    {
-      "name": "instagram-4",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/instagram-4.png"
-    },
-    {
-      "name": "instagram",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/instagram.png"
     },
     {
       "name": "kakaotalk",
@@ -23468,19 +19813,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/line-5.png"
     },
     {
-      "name": "line",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/line.png"
-    },
-    {
       "name": "play-color",
       "set": "shejiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/play-color.png"
-    },
-    {
-      "name": "play-green",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/play-green.png"
     },
     {
       "name": "qq-2",
@@ -23496,11 +19831,6 @@
       "name": "qq-music",
       "set": "shejiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/qq-music.png"
-    },
-    {
-      "name": "qq",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/qq.png"
     },
     {
       "name": "snapchat-2",
@@ -23543,19 +19873,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/telegram-6.png"
     },
     {
-      "name": "telegram-7",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/telegram-7.png"
-    },
-    {
       "name": "telegram-8",
       "set": "shejiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/telegram-8.png"
-    },
-    {
-      "name": "telegram",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/telegram.png"
     },
     {
       "name": "threads",
@@ -23563,19 +19883,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/threads.png"
     },
     {
-      "name": "tiktok-2",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/tiktok-2.png"
-    },
-    {
       "name": "tiktok-3",
       "set": "shejiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/tiktok-3.png"
-    },
-    {
-      "name": "tiktok-4",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/tiktok-4.png"
     },
     {
       "name": "tiktok",
@@ -23586,11 +19896,6 @@
       "name": "tinder",
       "set": "shejiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/tinder.png"
-    },
-    {
-      "name": "twitter-2",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/twitter-2.png"
     },
     {
       "name": "twitter-3",
@@ -23608,19 +19913,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/twitter-5.png"
     },
     {
-      "name": "twitter",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/twitter.png"
-    },
-    {
       "name": "wave",
       "set": "shejiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/wave.png"
-    },
-    {
-      "name": "wechat",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/wechat.png"
     },
     {
       "name": "weibo-2",
@@ -23671,11 +19966,6 @@
       "name": "weibo-art",
       "set": "shejiao",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/weibo-art.png"
-    },
-    {
-      "name": "weibo-black",
-      "set": "shejiao",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/shejiao/weibo-black.png"
     },
     {
       "name": "weibo-blue",
@@ -24493,11 +20783,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/bing-5.png"
     },
     {
-      "name": "bing-6",
-      "set": "sousuo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/bing-6.png"
-    },
-    {
       "name": "bing",
       "set": "sousuo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/bing.png"
@@ -24523,11 +20808,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/google-drive.png"
     },
     {
-      "name": "google",
-      "set": "sousuo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/google.png"
-    },
-    {
       "name": "phone-green-2",
       "set": "sousuo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/phone-green-2.png"
@@ -24538,11 +20818,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/phone-green-3.png"
     },
     {
-      "name": "phone-green",
-      "set": "sousuo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/phone-green.png"
-    },
-    {
       "name": "star-color",
       "set": "sousuo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/star-color.png"
@@ -24551,11 +20826,6 @@
       "name": "yahoo-2",
       "set": "sousuo",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/yahoo-2.png"
-    },
-    {
-      "name": "yahoo",
-      "set": "sousuo",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/sousuo/yahoo.png"
     },
     {
       "name": "anya-1",
@@ -25943,11 +22213,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/tiezhi/girl-hoodie-197.png"
     },
     {
-      "name": "girl-hoodie-198",
-      "set": "tiezhi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/tiezhi/girl-hoodie-198.png"
-    },
-    {
       "name": "girl-hoodie-199",
       "set": "tiezhi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/tiezhi/girl-hoodie-199.png"
@@ -27233,24 +23498,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/xinwen/hexagon-purple-2.png"
     },
     {
-      "name": "hexagon-purple",
-      "set": "xinwen",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/xinwen/hexagon-purple.png"
-    },
-    {
       "name": "iplayer",
       "set": "xinwen",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/xinwen/iplayer.png"
-    },
-    {
-      "name": "microsoft-2",
-      "set": "xinwen",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/xinwen/microsoft-2.png"
-    },
-    {
-      "name": "microsoft",
-      "set": "xinwen",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/xinwen/microsoft.png"
     },
     {
       "name": "nt-2",
@@ -27323,26 +23573,6 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youjian/email-3d.png"
     },
     {
-      "name": "email-black",
-      "set": "youjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youjian/email-black.png"
-    },
-    {
-      "name": "email-blue",
-      "set": "youjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youjian/email-blue.png"
-    },
-    {
-      "name": "email-document",
-      "set": "youjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youjian/email-document.png"
-    },
-    {
-      "name": "email-outline",
-      "set": "youjian",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youjian/email-outline.png"
-    },
-    {
       "name": "18-plus",
       "set": "youxi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/18-plus.png"
@@ -27356,16 +23586,6 @@
       "name": "cat-mahjong",
       "set": "youxi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/cat-mahjong.png"
-    },
-    {
-      "name": "cat-yellow-2",
-      "set": "youxi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/cat-yellow-2.png"
-    },
-    {
-      "name": "cat-yellow",
-      "set": "youxi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/cat-yellow.png"
     },
     {
       "name": "dino-2",
@@ -27383,24 +23603,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/dino-4.png"
     },
     {
-      "name": "dino-5",
-      "set": "youxi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/dino-5.png"
-    },
-    {
-      "name": "dino-pixel",
-      "set": "youxi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/dino-pixel.png"
-    },
-    {
       "name": "dino",
       "set": "youxi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/dino.png"
-    },
-    {
-      "name": "letter-l",
-      "set": "youxi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/letter-l.png"
     },
     {
       "name": "letter-m-red-2",
@@ -27423,19 +23628,9 @@
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/monument.png"
     },
     {
-      "name": "nba",
-      "set": "youxi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/nba.png"
-    },
-    {
       "name": "playstation",
       "set": "youxi",
       "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/playstation.png"
-    },
-    {
-      "name": "steam-2",
-      "set": "youxi",
-      "url": "https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/youxi/steam-2.png"
     },
     {
       "name": "steam",
