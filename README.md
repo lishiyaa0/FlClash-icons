@@ -2,7 +2,7 @@
 
 个人 FlClash / Mihomo 策略组图标合集。
 
-**总计：4709 个图标，分 27 套。**
+**总计：4903 个图标，分 27 套。**
 
 | 目录 | 数量 | 来源 | 说明 |
 |---|---|---|---|
@@ -43,21 +43,21 @@ https://raw.githubusercontent.com/lishiyaa0/FlClash-icons/main/icons.json
 
 ## 个人分类图标集
 
-以下 21 个目录来自 [fancha0/my-icons](https://github.com/fancha0/my-icons)，已统一压缩到 ≤256px（体积由 176 MB 降至 45 MB）：
+以下 21 个目录来自 [fancha0/my-icons](https://github.com/fancha0/my-icons)，原图（未压缩；该来源仓库已归档，图标已全部并入本仓库）：
 
 | 目录 | 数量 | 内容 | 目录 | 数量 | 内容 |
 |---|---|---|---|---|---|
-| `proxy/` | 166 | 代理软件（含 Pipe、Reka） | `liumeiti/` | 152 | 流媒体 |
-| `shejiao/` | 85 | 社交 | `ruanjian/` | 161 | 软件 |
-| `guoqi/` | 303 | 国旗 | `emby/` | 42 | Emby |
-| `youxi/` | 28 | 游戏 | `jichang/` | 28 | 机场 |
-| `jinrong/` | 25 | 金融 | `gouwu/` | 17 | 购物 |
-| `ai/` | 15 | AI 服务 | `sousuo/` | 15 | 搜索 |
-| `xinwen/` | 12 | 新闻 | `youjian/` | 1 | 邮件 |
-| `yinyue/` | 3 | 音乐 | `NAS/` | 2 | NAS |
-| `tiezhi/` | 533 | 贴纸 | `katong/` | 188 | 卡通 |
+| `proxy/` | 225 | 代理软件（含 Pipe、Reka） | `liumeiti/` | 214 | 流媒体 |
+| `shejiao/` | 101 | 社交 | `ruanjian/` | 176 | 软件 |
+| `guoqi/` | 316 | 国旗 | `emby/` | 45 | Emby |
+| `youxi/` | 35 | 游戏 | `jichang/` | 30 | 机场 |
+| `jinrong/` | 25 | 金融 | `gouwu/` | 18 | 购物 |
+| `ai/` | 17 | AI 服务 | `sousuo/` | 19 | 搜索 |
+| `xinwen/` | 15 | 新闻 | `youjian/` | 5 | 邮件 |
+| `yinyue/` | 3 | 音乐 | `NAS/` | 3 | NAS |
+| `tiezhi/` | 534 | 贴纸 | `katong/` | 188 | 卡通 |
 | `shenqibaobei/` | 118 | 神奇宝贝 | `dog/` | 31 | 萌宠 |
-| `dibiao/` | 45 | 地标 | | | |
+| `dibiao/` | 46 | 地标 | | | |
 
 用法同其他目录：
 
